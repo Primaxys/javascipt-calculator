@@ -37,10 +37,10 @@ function divideNumber(num1, num2) {
   return num1 / num2;
 }
 
-// Global Variables to store the first number, the math operator and the second number.
-let firstNumber = "";
-let mathOperator = "";
-let secondNumber = "";
+// Global Variables to store the first number, second number, and the math operator.
+let firstNumber;
+let mathOperator;
+let secondNumber;
 
 // The operate function calls the specific operator to be calculated on the numbers
 function operate(operator, num1, num2) {
@@ -58,14 +58,12 @@ function operate(operator, num1, num2) {
 const display = document.querySelector("#result");
 
 // This function appends the numbers to the screen of the calculator
-
 function populateDisplay(numberTyped) {
   firstNumber = display.textContent;
-  display.textContent = parseInt(firstNumber + numberTyped).toString();
-
-  if (firstNumber === "") return;
+  display.textContent = parseInt(firstNumber + numberTyped);
 }
 
+// This function appends an operator to the screen of the calculator
 function setOperator(operatorTyped) {
   mathOperator = display.textContent;
   display.textContent = (mathOperator + operatorTyped).toString();
@@ -131,7 +129,7 @@ subtract.addEventListener("click", () => {
 });
 
 divide.addEventListener("click", () => {
-  setOperator(" /");
+  setOperator("/");
 });
 
 multiply.addEventListener("click", () => {
