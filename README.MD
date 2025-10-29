@@ -4,5 +4,6 @@ I finally reached the final project of The Odin Project foundations course! I de
 
 ## The skills that i'll showcase in this project:
 
-- Flexbox skills
+- Basic HTML Webpage layout
+- Fundamental CSS knowledge (e.g. Basic Flexbox skills, Basic CSS styling etc.)
 - Fundamental JavaScript knowledge

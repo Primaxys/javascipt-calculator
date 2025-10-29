@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
     <title>JS Calculator Project</title>
   </head>
   <body>
@@ -14,32 +14,42 @@
       </div>
 
       <div id="row">
-        <button id="clear">C</button>
-        <button id="modulo">&percnt;</button>
-        <button id="divide">&#247;</button>
+        <button class="button clear" onclick="clearDisplay()">C</button>
+        <button class="button operator" onclick="setOperator('%')">
+          &percnt;
+        </button>
+        <button class="button operator" onclick="setOperator('/')">
+          &#247;
+        </button>
       </div>
       <div id="row2">
-        <button id="7">7</button>
-        <button id="8">8</button>
-        <button id="9">9</button>
-        <button id="multiply">&times;</button>
+        <button class="button" onclick="populateDisplay(7)">7</button>
+        <button class="button" onclick="populateDisplay(8)">8</button>
+        <button class="button" onclick="populateDisplay(9)">9</button>
+        <button class="button operator" onclick="setOperator('*')">
+          &times;
+        </button>
       </div>
       <div id="row3">
-        <button id="4">4</button>
-        <button id="5">5</button>
-        <button id="6">6</button>
-        <button id="subtract">&minus;</button>
+        <button class="button" onclick="populateDisplay(4)">4</button>
+        <button class="button" onclick="populateDisplay(5)">5</button>
+        <button class="button" onclick="populateDisplay(6)">6</button>
+        <button class="button operator" onclick="setOperator('-')">
+          &minus;
+        </button>
       </div>
       <div id="row4">
-        <button id="1">1</button>
-        <button id="2">2</button>
-        <button id="3">3</button>
-        <button id="addition">&plus;</button>
+        <button class="button" onclick="populateDisplay(1)">1</button>
+        <button class="button" onclick="populateDisplay(2)">2</button>
+        <button class="button" onclick="populateDisplay(3)">3</button>
+        <button class="button operator" onclick="setOperator('+')">
+          &plus;
+        </button>
       </div>
       <div id="row5">
-        <button id="0">0</button>
-        <button id="decimals">.</button>
-        <button id="equals">&equals;</button>
+        <button class="button zero" onclick="populateDisplay(0)">0</button>
+        <button>.</button>
+        <button class="button equal" onclick="calculate()">&equals;</button>
       </div>
     </div>
     <script src="script.js" defer></script>

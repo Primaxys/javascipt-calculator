@@ -10,7 +10,7 @@ body {
   align-items: center;
   margin: 250px;
   font-family: sans-serif;
-  background-color: black;
+  background-color: #4a5565;
   flex-direction: column;
 }
 
@@ -21,13 +21,13 @@ body {
   width: 250px;
   justify-content: center;
   align-items: center;
-  border: 3px solid white;
-  border-radius: 10px;
-  background-color: lightblue;
+  border: 3px solid #000;
+  border-radius: 15px;
+  background-color: #000;
 }
 
 #display {
-  border: 2px solid black;
+  border: 2px solid #000;
   width: 200px;
   height: 100px;
   margin: auto;
@@ -35,7 +35,7 @@ body {
   justify-content: flex-end;
   align-items: end;
   border-radius: 10px;
-  background-color: white;
+  background-color: #fff;
 }
 
 #row,
@@ -53,8 +53,24 @@ body {
 button {
   width: 54px;
   height: 54px;
-  border-radius: 100px;
+  border-radius: 10px;
+  font-size: 30px;
   border: none;
   margin: 3px;
-  background-color: whitesmoke;
+  background-color: #808080;
+  color: #fff;
+}
+
+button.clear,
+button.zero {
+  width: 114px;
+}
+
+button.clear {
+  background-color: #808080;
+}
+
+button.operator,
+button.equal {
+  background-color: #ffa500;
 }
