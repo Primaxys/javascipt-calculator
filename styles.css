@@ -28,7 +28,7 @@ body {
 
 #display {
   border: 2px solid #000;
-  width: 200px;
+  width: 215px;
   height: 100px;
   margin: auto;
   display: flex;
@@ -47,7 +47,7 @@ body {
 }
 
 #result {
-  font-size: 32px;
+  font-size: 40px;
 }
 
 button {

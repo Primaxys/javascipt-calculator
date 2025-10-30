@@ -13,9 +13,9 @@ function multiplyNumber(num1, num2) {
 
 function divideNumber(num1, num2) {
   if (num2 === 0) {
-    return "Cannot divide by 0";
+    return "ERROR";
   } else {
-    return num1 / num2;
+    return (num1 / num2).toFixed(2);
   }
 }
 
@@ -45,10 +45,15 @@ function operate(operator, num1, num2) {
 
 const display = document.querySelector("#result");
 
+// Global Variables to store the first number, second number and the math operator
 let firstNumber = "";
 let mathOperator = "";
 let secondNumber = "";
+
+// Tracker Variable
 let isFirstNumber = false;
+
+let result = "";
 
 function populateDisplay(numberTyped) {
   if (!isFirstNumber) {
@@ -61,11 +66,32 @@ function populateDisplay(numberTyped) {
 }
 
 function setOperator(operatorTyped) {
-  console.log(`Operator: ${mathOperator} = ${operatorTyped}`);
   if (firstNumber != "") {
+    if (result !== null) {
+      calculate();
+    }
+
+    if (secondNumber !== "" && mathOperator) {
+      calculate();
+    }
+
     mathOperator = operatorTyped;
     isFirstNumber = true;
     display.textContent = mathOperator;
+  }
+}
+
+function addDecimal() {
+  if (isFirstNumber) {
+    if (!secondNumber.includes(".")) {
+      secondNumber += ".";
+      display.textContent = secondNumber;
+    }
+  } else {
+    if (!firstNumber.includes(".")) {
+      firstNumber += ".";
+      display.textContent = firstNumber;
+    }
   }
 }
 
@@ -73,8 +99,9 @@ function clearDisplay() {
   firstNumber = "";
   secondNumber = "";
   mathOperator = "";
-  isFirstNumber = false;
+  result = "";
   display.textContent = "";
+  isFirstNumber = false;
 }
 
 function calculate() {
@@ -82,9 +109,9 @@ function calculate() {
     const num1 = parseFloat(firstNumber);
     const num2 = parseFloat(secondNumber);
 
-    const sum = operate(mathOperator, num1, num2);
-    display.textContent = sum;
-    firstNumber = sum.toString();
+    result = operate(mathOperator, num1, num2);
+    display.textContent = result;
+    firstNumber = result.toString();
     secondNumber = "";
     mathOperator = "";
     isFirstNumber = false;

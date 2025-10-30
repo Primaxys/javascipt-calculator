@@ -6,4 +6,4 @@ I finally reached the final project of The Odin Project foundations course! I de
 
 - Basic HTML Webpage layout
 - Fundamental CSS knowledge (e.g. Basic Flexbox skills, Basic CSS styling etc.)
-- Fundamental JavaScript knowledge
+- Fundamental JavaScript knowledge (e.g. Basic DOM Manipulation, Event calling, etc.)
